@@ -1,6 +1,6 @@
 # Deteksi Gambar Buatan AI
 
-Final project COMP6826001 Deep Learning, kelas LE01, BINUS University.
+Final project Deep Learning, LE01, BINUS University.
 
 Kelompok: Christopher Setyawan, Nur Hady, Nikolas Tjahjadi.
 
