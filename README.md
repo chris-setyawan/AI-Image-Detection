@@ -22,6 +22,8 @@ Dataset tidak disimpan di repo ini. Notebook mengambil data langsung dari Huggin
 | `notebooks/04_evaluasi.ipynb` | Evaluasi test awal, uji ketahanan E8, analisis kesalahan, waktu inferensi CPU |
 | `notebooks/05_uji_akhir.ipynb` | Evaluasi per blok split test (kecerahan 0,5, noise, flip, bersih, JPEG 50) |
 | `models/effnetb0_aug_degradasi.pt` | Bobot model aplikasi: EfficientNet-B0 dengan augmentasi degradasi (state_dict PyTorch) |
+| `app.py` | Aplikasi web Gradio: prediksi, probabilitas, kategori (asli, tidak yakin, AI), dan Grad-CAM |
+| `requirements.txt` | Library yang dibutuhkan aplikasi |
 
 Semua notebook disimpan beserta output dari eksekusi di Google Colab.
 
@@ -54,6 +56,15 @@ Temuan utama:
 1. Buka notebook di Google Colab dan pilih runtime T4 GPU.
 2. Notebook 02 sampai 05 menyimpan data dan hasil ke Google Drive pada folder `MyDrive/deep_learning`.
 3. Jalankan berurutan dari 01 sampai 05. Notebook 03 sampai 05 memakai hasil run dari notebook sebelumnya.
+
+## Menjalankan aplikasi
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Lalu buka http://localhost:7860. Aplikasi menerima satu gambar dan menampilkan probabilitas buatan AI, kategori hasil, dan peta Grad-CAM. Batas kategori "tidak yakin" dibaca dari `kalibrasi.json` bila tersedia.
 
 ## Memuat model
 
