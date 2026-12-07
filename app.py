@@ -180,6 +180,8 @@ CARA_MEMBACA = f"""
 
 BATASAN = """
 - Model dilatih dengan foto asli dari MS COCO dan gambar dari lima generator: Stable Diffusion 2.1, SDXL, Stable Diffusion 3, DALL-E 3, dan Midjourney v6. Gambar dari generator lain belum tentu terdeteksi.
+- Gambar AI dalam data latih bergaya foto realistis. Ilustrasi, seni digital, atau gambar bergaya kartun belum tentu terdeteksi dengan baik dan bisa masuk kategori tidak yakin.
+- Gambar dari internet umumnya sudah dikompres JPEG. Pada pengujian, kompresi membuat gambar AI cenderung dinilai lebih asli.
 - Pada pengujian, performa turun untuk gambar yang digelapkan (macro-F1 0,81) dan diberi noise (0,84), dibanding gambar bersih (0,91). Kesalahan yang paling sering terjadi adalah gambar AI yang dinilai asli.
 - Model cenderung memakai tekstur halus. Foto asli yang buram atau sangat halus bisa dinilai sebagai buatan AI.
 - Gambar diubah ke ukuran 224 x 224 piksel sebelum diproses, sehingga detail kecil bisa hilang.
