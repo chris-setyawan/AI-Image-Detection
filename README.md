@@ -21,6 +21,8 @@ Dataset tidak disimpan di repo ini. Notebook mengambil data langsung dari Huggin
 | `notebooks/03_eksperimen.ipynb` | E2 sampai E7 pada ResNet-50: strategi transfer learning, learning rate, batch size, optimizer, augmentasi, jumlah epoch |
 | `notebooks/04_evaluasi.ipynb` | Evaluasi test awal, uji ketahanan E8, analisis kesalahan, waktu inferensi CPU |
 | `notebooks/05_uji_akhir.ipynb` | Evaluasi per blok split test (kecerahan 0,5, noise, flip, bersih, JPEG 50) |
+| `notebooks/06_kalibrasi.ipynb` | Batas kategori aplikasi dari data validation, sebaran kategori per blok test, dan contoh Grad-CAM |
+| `examples/` | Contoh gambar untuk aplikasi: foto HP kelompok (asli) dan gambar buatan generator AI |
 | `models/effnetb0_aug_degradasi.pt` | Bobot model aplikasi: EfficientNet-B0 dengan augmentasi degradasi (state_dict PyTorch) |
 | `app.py` | Aplikasi web Gradio: prediksi, probabilitas, kategori (asli, tidak yakin, AI), dan Grad-CAM |
 | `requirements.txt` | Library yang dibutuhkan aplikasi |
