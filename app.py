@@ -319,6 +319,7 @@ TENTANG_ATAS = f"""
   <p class="sub">Macro-F1 dihitung dengan ambang 0,5. Persentase dihitung dengan batas kategori aplikasi, sisanya masuk kategori tidak yakin atau kategori yang salah.</p>
 
   <h2>Sebaran probabilitas pada data validation</h2>
+  <p class="sub">Persentase dihitung per kelas. Garis putus-putus menandai batas kategori aplikasi.</p>
 </div>
 """
 
