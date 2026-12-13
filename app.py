@@ -418,6 +418,14 @@ gradio-app, .gradio-container { position: relative; z-index: 1; background: tran
   border: none !important; border-radius: 999px !important; font-weight: 700 !important; }
 #tombol-hapus { border-radius: 999px !important; background: rgba(255, 255, 255, 0.04) !important;
   border: 1px solid rgba(255, 255, 255, 0.14) !important; color: var(--teks) !important; }
+.gallery { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(88px, 1fr)); gap: 10px !important; }
+button.gallery-item { border-radius: 12px !important; padding: 0 !important; overflow: hidden; width: 100% !important;
+  height: 88px !important; border: 1px solid var(--garis-tipis) !important; background: #0f0f16 !important;
+  transition: border-color 0.2s, transform 0.2s; }
+button.gallery-item:hover { border-color: rgba(245, 193, 108, 0.7) !important; transform: translateY(-2px); }
+button.gallery-item > span, button.gallery-item .container { display: block !important; width: 100% !important;
+  height: 100% !important; max-width: none !important; }
+button.gallery-item img { width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover; }
 button[role="tab"] { font-weight: 600 !important; }
 button[role="tab"][aria-selected="true"] { color: var(--emas) !important; }
 
