@@ -1,0 +1,6 @@
+{
+  "t_lo": 0.5,
+  "t_hi": 0.85,
+  "kriteria": "maksimal 5% salah per kelas",
+  "sumber": "validation, F_effnetb0_aug_degradasi"
+}
